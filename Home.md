@@ -16,4 +16,4 @@ The following are links to my additional course content:
   - Root to hosted enviornment on Heroku
     --> https://michels-melissa-webdev.herokuapp.com/
   - Link to my project (coming -- will be updated)
-  - Link to my assignment (coming -- will be updated)
+  - Link to my assignment https://michels-melissa-webdev.herokuapp.com/assignment/index.html
