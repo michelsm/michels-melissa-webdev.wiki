@@ -1,4 +1,4 @@
-# Welcome to the michels-melissa-webdev wiki!
+## Welcome to the michels-melissa-webdev wiki!
 
 My name is Melissa Michels and I am currently enrolled in Web Development as a 
 rising junior at Northeastern University. I am majoring in Computer Science 
