@@ -13,12 +13,6 @@ The purpose of the 'michels-melissa-webdev' repository is to contain the code
 for my CS capstone course -- CS4550 Web Development.
 
 The following are links to my additional course content:
-  - Root to hosted enviornment on Heroku
-
-    --> https://michels-melissa-webdev.herokuapp.com/
-
+  - Root to hosted enviornment on Heroku [here](https://michels-melissa-webdev.herokuapp.com/)!
   - Link to my project (coming -- will be updated)
-
-  - Link to my assignment 
-
-    --> https://michels-melissa-webdev.herokuapp.com/assignment/index.html
+  - Link to my assignment [here](https://michels-melissa-webdev.herokuapp.com/assignment/index.html)!
