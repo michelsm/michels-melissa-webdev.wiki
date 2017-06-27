@@ -1,3 +1,14 @@
+Identified User Login:
+username: alice
+password: alice
+
+
+Admin Login:
+username: admin
+password: admin
+
+
+
 1) A user related to another user: **A Foodie user searches for and follows another Foodie user.**
 
 Steps:
@@ -96,6 +107,7 @@ Steps:
 * Select the update button for a particular user
 * Fill out all fields and submit
 
+* Admins can make other users admins by changing their privileges under update.
 
 
 
