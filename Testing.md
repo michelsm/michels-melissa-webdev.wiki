@@ -22,6 +22,10 @@ Steps:
 * Click the follow button to add this user to your following list
 * In addition, the user could click on the searched user's name or picture to navigate to and view their page
 
+ex: search by username- sarah123, bobIsCool
+
+ex: search by first name- Melissa, Sarah, Alice, Bob, Admin
+
 
 
 2) A user searches for list of domain objects that match a criteria: **A Foodie user searches for recipes by key word, cuisine type or ingredient.**
