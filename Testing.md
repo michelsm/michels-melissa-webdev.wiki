@@ -1,11 +1,15 @@
-Identified User Login:
-username: alice
+**Identified User Login:**
+
+username: alice |
 password: alice
 
 
-Admin Login:
-username: admin
+
+**Admin Login:**
+
+username: admin |
 password: admin
+
 
 
 
